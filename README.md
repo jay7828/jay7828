@@ -28,7 +28,7 @@ Python, FastAPI, React and LLMs by day. On my own: an inference engine for Apple
       <br><br>
       <code>C++</code> <code>Metal</code> <code>Core ML</code> <code>llama.cpp</code> <code>Python</code>
       <br><br>
-      <a href="https://dooms-kappa.vercel.app">Website</a> · <a href="https://github.com/jay7828/dooms">Source (Apache-2.0)</a>
+      <a href="https://dooms-kappa.vercel.app">Website</a> · <a href="https://github.com/jay7828/dooms">Source (Apache-2.0)</a> · <a href="https://www.jayeshsharma.me/writing/how-i-built-dooms-cpp">How I built it</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://dooms-inference.vercel.app"><img src="assets/dooms-inference.png" alt="Dooms Inference website"></a>
@@ -126,4 +126,4 @@ Before HUB9: Web Developer Intern at DevFolks, Indore (2023).
 
 The fastest way to reach me is email: **[jayesh.work011@gmail.com](mailto:jayesh.work011@gmail.com)**. Based in Indore, India, and open to new roles and collaborations.
 
-[Portfolio](https://www.jayeshsharma.me) · [LinkedIn](https://www.linkedin.com/in/jayesh-sharma-704283251/) · Phone +91 7828123916
+[Portfolio](https://www.jayeshsharma.me) · [Resume](https://www.jayeshsharma.me/resume) · [Projects](https://www.jayeshsharma.me/projects) · [LinkedIn](https://www.linkedin.com/in/jayesh-sharma-704283251/) · Phone +91 7828123916
